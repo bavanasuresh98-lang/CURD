@@ -104,12 +104,12 @@ urlpatterns = [
 
 
 ## OUTPUT
-![Add](output/add.png)
-![View](output/view.png)
-![Edit page](output/edit_page.png)
-![Update form](output/update_page.png)
-![After update](output/after_update.png)
-![Delete](output/delete.png)
+![Add](add.png)
+![View](view.png)
+![Edit page](edit_page.png)
+![Update form](update_page.png)
+![After update](after_update.png)
+![Delete](delete.png)
 
 
 ## RESULT
