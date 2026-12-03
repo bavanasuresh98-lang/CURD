@@ -107,7 +107,7 @@ urlpatterns = [
 ![Add](output/add.png)
 ![View](output/view.png)
 ![Edit page](output/edit_page.png)
-![Update form](output/update_form.png)
+![Update form](output/update_page.png)
 ![After update](output/after_update.png)
 ![Delete](output/delete.png)
 
