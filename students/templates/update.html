@@ -1,0 +1,7 @@
+<h2>Update Student</h2>
+<form method="post">
+  {% csrf_token %}
+  <input name="name" value="{{ s.name }}" required>
+  <input name="email" type="email" value="{{ s.email }}" required>
+  <button>Update</button>
+</form>
